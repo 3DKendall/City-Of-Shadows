@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f494930c806a27f4ea1ae098080dc295, type: 3}
+  m_Name: Axe
+  m_EditorClassIdentifier: 
+  icon: {fileID: 0}
+  recipieName: AXE
+  requrirements:
+  - {fileID: 11400000, guid: 90f1e23acdc4d7143b6332a7d73330b4, type: 2}
+  - {fileID: 11400000, guid: 18f62c35490b8d84ea2fca8e2a86fbed, type: 2}
+  craftingTime: 1
+  outcome: {fileID: 11400000, guid: c37a5dcdbbeeb7d47b10c668a36dd525, type: 2}
+  outcomeAmount: 1

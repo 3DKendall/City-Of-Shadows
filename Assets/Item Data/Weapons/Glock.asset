@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a9a39975ef91e64894c2d4549cf9be8, type: 3}
+  m_Name: Glock
+  m_EditorClassIdentifier: 
+  ID: 0
+  itemType: 2
+  icon: {fileID: 1982415782, guid: 4590697313dd5ca479034d2ca99f3f3f, type: 3}
+  itemName: Glock
+  description: Self Defence
+  isStackable: 0
+  maxStack: 1
+  damage: 20
+  range: 200
+  magSize: 30
+  bulletData: {fileID: 11400000, guid: 8af6e3ad72dfe104ea372fcf077fd001, type: 2}
+  fireRate: 0.1
+  horizontalRecoil: 0
+  minVerticalRecoil: 0
+  maxVerticalRecoil: 0
+  hipSpread: 0.04
+  aimSpread: 0
+  shotgunFire: 0
+  pelletsPerShot: 8
+  shootSound: {fileID: 0}
+  reloadSound: {fileID: 0}
+  takoutSound: {fileID: 0}
+  emptySound: {fileID: 0}
+  healthChange: 10
+  hungerChange: 10
+  thirstChange: 10
